@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+<title id="title">AngeCrystal — AI agents and systems</title><desc id="desc">Building small systems. Exploring what lies underneath.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101721"/><stop offset="1" stop-color="#201b30"/></linearGradient></defs>
+<rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+<path d="M0 239H1200" stroke="#a895cf" stroke-opacity=".3"/>
+<g fill="none" stroke="#8e83ab" stroke-opacity=".3"><path d="M850 61L976 120L1093 53M976 120L1110 184M850 61L848 186L976 120M1093 53L1110 184L848 186"/><circle cx="976" cy="120" r="79" stroke-dasharray="3 8"/></g>
+<g fill="#bba1e4"><circle cx="850" cy="61" r="5"/><circle cx="1093" cy="53" r="5"/><circle cx="1110" cy="184" r="5"/><circle cx="848" cy="186" r="5"/></g>
+<path d="M976 95L1001 120L976 145L951 120Z" fill="#bba1e4" fill-opacity=".12" stroke="#cfb9ef"/>
+<path d="M970 120H982M976 114V126" stroke="#d8caef"/>
+<text x="50" y="54" font-family="monospace" font-size="13" letter-spacing="3" fill="#b3d2c9">AI AGENTS / SYSTEMS / OPEN EXPLORATION</text>
+<text x="46" y="131" font-family="system-ui,Segoe UI,sans-serif" font-size="58" font-weight="600" letter-spacing="-2" fill="#eeeaf5">AngeCrystal</text>
+<text x="50" y="181" font-family="system-ui,Segoe UI,sans-serif" font-size="19" fill="#b7b4c8">Building small systems. Exploring what lies underneath.</text>
+</svg>

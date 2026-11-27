@@ -32,14 +32,16 @@
 - 被 `/clear` 丢弃的迟到回复在插入前返回，不滚动、不显示入口。
 - 只设置容器 `scrollTop`，不使用 `scrollIntoView` 或平滑滚动，所以不会拖动整页，也不受减少动态效果设置影响。
 
-## GitHub Profile README
+## GitHub Profile README（2026-11-27 静态版）
 
-`README.md` 和 `README.en.md` 由 `npm run build:profile` 生成，不要手改。GitHub README 会去掉 script、iframe、input 和 form，所以不能放可输入的终端。README 里放的是 `scripts/build-terminal-demo.cjs` 从 `web/content/` 生成的动画终端 SVG：依次演示 `/help`、`/whoami`、`/skill`，点击进入对应语言的 Pages 终端。
+`README.md` 和 `README.en.md` 由 `npm run build:profile` 生成。主页采用静态标题图、动漫插画、代表项目、技术探索与 AI 生态链接。终端只保留导航链接，实际交互继续由 GitHub Pages 提供。
 
-- 生成的文件：`assets/terminal-demo.{zh,en}.svg`（SMIL 动画）和 `assets/terminal-demo.{zh,en}.static.svg`（减少动态效果时使用）。修改内容或命令后，重新运行 `npm run build:profile`，演示会同步更新。
-- 动画 SVG 的基础属性就是完整的 `/help` 画面，所以不支持 SVG 动画的查看器会显示这一帧，不会是空白窗口。
-- 中文按宽字符折行（不让逗号句号出现在行首），英文按单词折行；超出窗口的回复截断为 `…`。
-- 生成后运行 `npm run build:preview`（需先 `npm install`）更新本地预览 `preview.html`、`preview.en.html`。
+- 构建生成 `assets/profile-header.svg` 和两个 AI 生态文字徽章；这些是本地静态 SVG，不使用动画、第三方统计图片或远程图片服务。
+- 个人插画使用已有的 `assets/crystal-atelier.png`。OpenAI / Anthropic 为生态关注链接，徽章使用自绘通用菱形，不代表官方认证或合作。
+- 旧 terminal-demo 文件保留，但不再被 README 引用或由 profile 构建更新。
+- `npm run build:preview` 生成本地中英文预览；预览主题开关仅用于开发检查，不属于 GitHub README 功能。
+- 设计参考：Karpathy 的个人站点 https://karpathy.ai/ 与 Simon Willison 的 GitHub 主页 https://github.com/simonw 。借鉴简洁身份介绍、项目优先和直接可读的内容层级。
+- 本次验证：两种语言生成成功；静态资源、本地链接和 SVG XML 检查通过；深色、浅色布局已人工预览。终端应用未改动。
 
 ## 维护内容
 
@@ -113,7 +115,7 @@ GitHub 自动发布提交后的 docs/。不用 Sites，不需要 API 密钥或�
 
 本次部署前浏览器验收：27 passed, 0 failed。软键盘缩放为模拟视口测试，未实测实体手机。
 
-修改内容或命令后，发布前还要运行 `npm run build:profile`，让 README 演示同步，并把 `README*.md` 和 `assets/terminal-demo.*` 一起提交。
+修改个人主页时运行 `npm run build:profile`，提交 `README*.md`、构建脚本与生成的静态资源。终端内容修改仍按 Pages 流程发布。
 
 ## 验证（2026-10-12 双语与内容访问）
 
